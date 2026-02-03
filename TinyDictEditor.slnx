@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TinyDictEditor.Avalonia/TinyDictEditor.Avalonia.csproj" />
+    <Project Path="src/TinyDictEditor.Core/TinyDictEditor.Core.csproj" />
+    <Project Path="src/TinyDictEditor.Mvvm/TinyDictEditor.Mvvm.csproj" />
+    <Project Path="src/TinyDictEditor.Presentation/TinyDictEditor.Presentation.csproj" />
+    <Project Path="src/TinyDictEditor.Wpf/TinyDictEditor.Wpf.csproj" />
+  </Folder>
+</Solution>
